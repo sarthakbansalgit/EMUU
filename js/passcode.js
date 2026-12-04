@@ -24,7 +24,7 @@
             input.disabled = true;
             submitButton.disabled = true;
             window.setTimeout(function () {
-                window.location.replace("heart.html");
+                window.location.replace("birthday.html");
             }, 500);
             return;
         }
